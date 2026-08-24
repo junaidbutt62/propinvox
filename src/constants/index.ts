@@ -77,8 +77,8 @@ export const NAV_ITEMS = [
 export const COMPANY = {
   name: 'We Work Solutions',
   tagline: 'Premium Lead Generation for Real Estate Professionals',
-  email: 'hello@weworksolutions.com',
-  phone: '+1 (888) 555-0190',
+  email: 'Support.weworksolutions@gmail.com',
+  phone: '224-579-8177',
   address: '1209 Orange St, Wilmington, DE 19801',
   socials: {
     linkedin: '#',
