@@ -1,15 +1,12 @@
 import { useState, Fragment } from 'react';
 import { motion } from 'framer-motion';
 import { Check, ChevronDown } from 'lucide-react';
-import Button from '@/components/ui/Button';
 import Accordion from '@/components/ui/Accordion';
 import { SectionContainer, SectionHeading } from '@/components/ui/Card';
 import { PRICING_PLANS, COMPARISON_GROUPS, FAQS } from '@/data/content';
 import { staggerContainer, staggerItem, fadeUp } from '@/animations';
-import { useConsultation } from '@/context/ConsultationContext';
 
 export default function Pricing() {
-  const { open } = useConsultation();
   const [expanded, setExpanded] = useState<string | null>(null);
 
   return (
@@ -84,13 +81,6 @@ export default function Pricing() {
                   </li>
                 ))}
               </ul>
-              <Button
-                variant={plan.highlight ? 'gradient' : 'outline'}
-                className="w-full"
-                onClick={() => open(plan.name)}
-              >
-                Get Started
-              </Button>
             </motion.div>
           );
           })}

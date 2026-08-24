@@ -29,7 +29,7 @@ export default function About() {
       <section className="relative overflow-hidden bg-gradient-hero py-24 text-white lg:py-32">
         <div className="container-page relative z-10 max-w-3xl text-center">
           <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="text-4xl font-bold sm:text-5xl lg:text-6xl">
-            We are LeadNova
+            We are We Work Solutions
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="mt-6 text-lg text-ink-inverse/70">
             A team of data scientists, callers, and strategists obsessed with one thing:
@@ -45,7 +45,7 @@ export default function About() {
             <span className="mb-3 inline-block rounded-full bg-primary-bg px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary">Our Mission</span>
             <h2 className="text-3xl font-bold text-ink sm:text-4xl">Make great leads accessible to every real estate professional</h2>
             <p className="mt-4 text-lg leading-relaxed text-ink-muted">
-              We started LeadNova after watching too many talented agents burn out chasing
+              We started We Work Solutions after watching too many talented agents burn out chasing
               bad leads from overpriced marketplaces. We knew there was a better way — one built
               on data, verification, and genuine partnership.
             </p>

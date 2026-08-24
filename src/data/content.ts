@@ -68,7 +68,7 @@ export const PRICING_PLANS = [
     tagline: 'For solo agents testing the waters',
     highlight: false,
     features: [
-      '150 verified leads / month',
+      '7 verified leads / month',
       'Buyer lead generation',
       'Email outreach sequences',
       'Basic CRM integration',
@@ -85,7 +85,7 @@ export const PRICING_PLANS = [
     highlight: true,
     badge: 'Most Popular',
     features: [
-      '350 verified leads / month',
+      '12 verified leads / month',
       'Buyer + Seller lead generation',
       'Cold calling (20 hrs / mo)',
       'Appointment setting included',
@@ -102,7 +102,7 @@ export const PRICING_PLANS = [
     tagline: 'For top producers maximizing pipeline',
     highlight: false,
     features: [
-      '750 verified leads / month',
+      '16 verified leads / month',
       'All lead types included',
       'Cold calling (50 hrs / mo)',
       'Dedicated appointment setter',
@@ -122,8 +122,8 @@ export const PRICING_PLANS = [
     badge: 'Save 15%',
     features: [
       'Everything in Premium',
-      '1,000 verified leads / month',
-      'Unlimited cold calling hours',
+      '20 verified leads / month',
+      '120 cold calling hours',
       'Full team seats included',
       'White-glove onboarding',
       'Quarterly business review',

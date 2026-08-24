@@ -3,12 +3,11 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, TrendingUp, ShieldCheck, Zap, Target, Users, BarChart3, Sparkles, CheckCircle2 } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import { SectionContainer, SectionHeading } from '@/components/ui/Card';
-import { FeatureCard, StatsCard, BlogCard } from '@/components/ui/PricingCard';
+import { FeatureCard, BlogCard } from '@/components/ui/PricingCard';
 import Accordion from '@/components/ui/Accordion';
 import Timeline from '@/components/ui/Timeline';
 import Testimonials from '@/components/ui/Testimonials';
-import { useInView, useCountUp } from '@/hooks';
-import { SERVICES, STATS, PROCESS_STEPS, INDUSTRIES, FAQS, PRICING_PLANS, BLOG_POSTS } from '@/data/content';
+import { SERVICES, PROCESS_STEPS, INDUSTRIES, FAQS, PRICING_PLANS, BLOG_POSTS } from '@/data/content';
 import { fadeUp, fadeLeft, fadeRight, staggerContainer, staggerItem, scaleIn, blurIn } from '@/animations';
 import { useConsultation } from '@/context/ConsultationContext';
 
@@ -185,32 +184,8 @@ function HowItWorks() {
   );
 }
 
-// ─── STATISTICS ─────────────────────────────────────────────────────
-function Statistics() {
-  const [ref, inView] = useInView<HTMLDivElement>({ threshold: 0.3 });
-  return (
-    <section className="relative overflow-hidden bg-surface-dark py-20 lg:py-28">
-      <div className="container-page">
-        <motion.div
-          ref={ref}
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.3 }}
-          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
-        >
-          {STATS.map((stat) => (
-            <StatsCard key={stat.label} value={stat.value} suffix={stat.suffix} label={stat.label} start={inView} />
-          ))}
-        </motion.div>
-      </div>
-    </section>
-  );
-}
-
 // ─── PRICING PREVIEW ────────────────────────────────────────────────
 function PricingPreview() {
-  const { open } = useConsultation();
   return (
     <SectionContainer id="pricing-preview">
       <SectionHeading
@@ -258,14 +233,6 @@ function PricingPreview() {
                   </li>
                 ))}
               </ul>
-              <Button
-                variant={plan.highlight ? 'gradient' : 'outline'}
-                className="w-full"
-                size="sm"
-                onClick={() => open(plan.name)}
-              >
-                Get Started
-              </Button>
             </motion.div>
           );
         })}
@@ -312,7 +279,7 @@ function WhyChooseUs() {
   return (
     <SectionContainer id="why-us">
       <SectionHeading
-        eyebrow="Why LeadNova"
+        eyebrow="Why We Work Solutions"
         title="Why top-producing realtors choose us"
         subtitle="We are not a lead marketplace. We are your dedicated lead generation partner."
       />
@@ -476,7 +443,6 @@ export default function Home() {
       <Hero />
       <Features />
       <HowItWorks />
-      <Statistics />
       <PricingPreview />
       <OurProcess />
       <WhyChooseUs />

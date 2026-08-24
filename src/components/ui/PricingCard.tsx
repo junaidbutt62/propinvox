@@ -1,7 +1,5 @@
 import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
-import Button from './Button';
-import { useConsultation } from '@/context/ConsultationContext';
 import { staggerItem } from '@/animations';
 import { useCountUp } from '@/hooks';
 import type { ComponentType } from 'react';
@@ -23,8 +21,6 @@ interface PricingCardProps {
 }
 
 export default function PricingCard({ plan, icon: Icon }: PricingCardProps) {
-  const { open } = useConsultation();
-
   return (
     <motion.div
       variants={staggerItem}
@@ -70,13 +66,6 @@ export default function PricingCard({ plan, icon: Icon }: PricingCardProps) {
           </li>
         ))}
       </ul>
-      <Button
-        variant={plan.highlight ? 'gradient' : 'outline'}
-        className="w-full"
-        onClick={() => open(plan.name)}
-      >
-        Get Started
-      </Button>
     </motion.div>
   );
 }

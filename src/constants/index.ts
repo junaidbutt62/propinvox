@@ -75,9 +75,9 @@ export const NAV_ITEMS = [
 ] as const;
 
 export const COMPANY = {
-  name: 'PROP INVOX',
+  name: 'We Work Solutions',
   tagline: 'Premium Lead Generation for Real Estate Professionals',
-  email: 'hello@leadnova.co',
+  email: 'hello@weworksolutions.com',
   phone: '+1 (888) 555-0190',
   address: '1209 Orange St, Wilmington, DE 19801',
   socials: {
